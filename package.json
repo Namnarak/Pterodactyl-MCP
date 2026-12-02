@@ -33,7 +33,7 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/namnarak/Pterodactyl-MCP.git"
+    "url": "git+https://github.com/Namnarak/Pterodactyl-MCP.git"
   },
   "engines": {
     "node": ">=20.0.0"

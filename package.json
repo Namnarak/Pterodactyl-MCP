@@ -40,7 +40,6 @@
   },
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.27.1",
-    "agents": "^0.7.6",
     "zod": "^4.3.6"
   },
   "devDependencies": {

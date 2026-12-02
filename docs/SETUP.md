@@ -1,6 +1,6 @@
 # Setup
 
-This guide shows the common MCP client configuration for `@namkrub/pterodactyl-mcp`.
+This guide shows the common MCP client configuration for `@p.namnarak/pterodactyl-mcp`.
 
 ## Requirements
 
@@ -19,7 +19,7 @@ Use this when you only need tools for servers your Pterodactyl account can acces
   "mcpServers": {
     "pterodactyl": {
       "command": "npx",
-      "args": ["-y", "@namkrub/pterodactyl-mcp"],
+      "args": ["-y", "@p.namnarak/pterodactyl-mcp"],
       "env": {
         "PTERODACTYL_URL": "https://panel.example.com",
         "PTERODACTYL_CLIENT_KEY": "ptlc_xxxxxxxxxxxxx"
@@ -36,7 +36,7 @@ Legacy environment variable names are also supported:
   "mcpServers": {
     "pterodactyl": {
       "command": "npx",
-      "args": ["-y", "@namkrub/pterodactyl-mcp"],
+      "args": ["-y", "@p.namnarak/pterodactyl-mcp"],
       "env": {
         "PTERO_URL": "https://panel.example.com",
         "PTERO_KEY": "ptlc_xxxxxxxxxxxxx"
@@ -55,7 +55,7 @@ Use this when you want Application API tools for panel-wide administration.
   "mcpServers": {
     "pterodactyl": {
       "command": "npx",
-      "args": ["-y", "@namkrub/pterodactyl-mcp"],
+      "args": ["-y", "@p.namnarak/pterodactyl-mcp"],
       "env": {
         "PTERODACTYL_URL": "https://panel.example.com",
         "PTERODACTYL_APP_KEY": "ptla_xxxxxxxxxxxxx"
@@ -74,7 +74,7 @@ Use this when you want both admin tools and client account/server tools.
   "mcpServers": {
     "pterodactyl": {
       "command": "npx",
-      "args": ["-y", "@namkrub/pterodactyl-mcp"],
+      "args": ["-y", "@p.namnarak/pterodactyl-mcp"],
       "env": {
         "PTERODACTYL_URL": "https://panel.example.com",
         "PTERODACTYL_APP_KEY": "ptla_xxxxxxxxxxxxx",
@@ -98,7 +98,7 @@ For TOML-based clients such as Codex:
 ```toml
 [mcp_servers.pterodactyl]
 command = "npx"
-args = ["-y", "@namkrub/pterodactyl-mcp"]
+args = ["-y", "@p.namnarak/pterodactyl-mcp"]
 startup_timeout_sec = 90
 
 [mcp_servers.pterodactyl.env]
@@ -127,7 +127,7 @@ The client expected JSONL but received `Content-Length` framed output. This pack
 
 Check that:
 
-- The package name is reachable with `npm view @namkrub/pterodactyl-mcp version`.
+- The package name is reachable with `npm view @p.namnarak/pterodactyl-mcp version`.
 - `PTERODACTYL_URL` is reachable from the machine running the MCP client.
 - The API key is valid and belongs to the mode you configured.
 - The MCP client startup timeout is at least 60-90 seconds when using `npx` for the first run.
